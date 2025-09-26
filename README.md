@@ -109,9 +109,12 @@ Analista → ajustes (WAF / iptables) → rede
   }
   ]
     ```
+
 - ![XSS](logs/logxssblock.png)
 
 - sqli
+
+
 ```json
 [
   {
@@ -133,13 +136,6 @@ Analista → ajustes (WAF / iptables) → rede
 ]
 ```
 ![SQLi](logs/logsqliblock.png)
-
-**iptables/tcpdump, tuning, decisões**
-
-
-
-
-
 
 
 ## 6. Resposta a Incidente (NIST IR)
