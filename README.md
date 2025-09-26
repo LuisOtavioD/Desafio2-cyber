@@ -7,8 +7,8 @@ Em um ambiente Docker controlado, um WAF (ModSecurity com OWASP CRS) protege uma
 
 | Modo do WAF        | Proteção alcançada | Observação |
 |--------------------|--------------------|-----------|
-| Detection Only     | Baixo / Médio      | Ataques registrados, não impedidos. Útil para calibrar regras. |
-| Blocking Mode      | Alto               | Ataques detectados e bloqueados (ex.: 403), aplicação protegida. |
+| Detection Only     | Baixo / Médio      | Ataques registrados, não impedidos. 302 |
+| Blocking Mode      | Alto               | Ataques detectados e bloqueados 403, aplicação protegida. |
 
 > **Resumo:** com o WAF em detecção a proteção é limitada; ao ativar bloqueio, o nível de proteção aumenta para **alto**, pois as tentativas de SQLi e XSS foram neutralizadas.
 
