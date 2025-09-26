@@ -51,13 +51,13 @@ Analista → ajustes (WAF / iptables) → rede
 
 ## 5. Execução e Evidências
 - ![SQLi](logs/logsqlipassa.png)
-  **detalhes:**Esse log tem oh codigo HTTP:302, ele mostra como foi detectado um SQLi mas não bloqueia ele
-  - ![XSS](logs/logxsspassa.png)
-  **detalhes:**Esse log possui oh mesmo codigo HTTP:302, tambem detecta um ataque mas agora XSS e tambem não bloqueia ele
-  **Resultado**Nos dois logs ambos ataques foram detectados mas não foram bloqueados
+  **Detalhes:** Esse log tem oh codigo HTTP:302, ele mostra como foi detectado um SQLi mas não bloqueia ele
+- ![XSS](logs/logxsspassa.png)
+  **Detalhes:** Esse log possui oh mesmo codigo HTTP:302, tambem detecta um ataque mas agora XSS e tambem não bloqueia ele
+  **Resultado** Nos dois logs ambos ataques foram detectados mas não foram bloqueados
 
 **Modo blocking (403 + logs CRS)**
-  - xss
+  - **XSS**
    ```json
    [
   {
@@ -108,11 +108,12 @@ Analista → ajustes (WAF / iptables) → rede
     "src": "192.168.35.11"
   }
   ]
-    ```
+```
+    
 
 - ![XSS](logs/logxssblock.png)
 
-- sqli
+- **SQLi**
 
 
 ```json
@@ -135,7 +136,8 @@ Analista → ajustes (WAF / iptables) → rede
   }
 ]
 ```
-![SQLi](logs/logsqliblock.png)
+
+- ![SQLi](logs/logsqliblock.png)
 
 
 ## 6. Resposta a Incidente (NIST IR)
