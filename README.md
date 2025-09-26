@@ -109,7 +109,7 @@ Analista → ajustes (WAF / iptables) → rede
   }
   ]
     ```
-- ![XSS](logxssblock.png)
+- ![XSS](logs/logxssblock.png)
 
 - sqli
 ```json
@@ -132,7 +132,7 @@ Analista → ajustes (WAF / iptables) → rede
   }
 ]
 ```
-![SQLi](logsqliblock.png)
+![SQLi](logs/logsqliblock.png)
 
 **iptables/tcpdump, tuning, decisões**
 
